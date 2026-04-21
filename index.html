@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Instagram • Вход</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 350px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #dbdbdb;
+            border-radius: 8px;
+            padding: 40px 30px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .logo {
+            margin-bottom: 30px;
+        }
+
+        .logo svg {
+            width: 175px;
+        }
+
+        input {
+            width: 100%;
+            padding: 9px 8px;
+            margin: 5px 0;
+            background: #fafafa;
+            border: 1px solid #dbdbdb;
+            border-radius: 4px;
+            font-size: 12px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #a8a8a8;
+        }
+
+        button {
+            width: 100%;
+            background-color: #0095f6;
+            color: white;
+            padding: 7px 16px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background-color: #1877f2;
+        }
+
+        .forgot {
+            display: block;
+            font-size: 12px;
+            color: #00376b;
+            text-decoration: none;
+            margin-top: 12px;
+        }
+
+        .signup {
+            background: white;
+            border: 1px solid #dbdbdb;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .signup a {
+            color: #0095f6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .message {
+            font-size: 12px;
+            color: #ed4956;
+            margin-top: 10px;
+            word-break: break-word;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #8e8e8e;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 175 51" fill="none">
+                <path d="M87.8 12.4c-2.2 0-4.3.4-6.3 1.2-1.9.8-3.6 1.9-5 3.3-1.4 1.4-2.5 3.1-3.3 5-0.8 1.9-1.2 4-1.2 6.3 0 2.2.4 4.3 1.2 6.3.8 1.9 1.9 3.6 3.3 5 1.4 1.4 3.1 2.5 5 3.3 1.9.8 4 1.2 6.3 1.2 2.2 0 4.3-.4 6.3-1.2 1.9-.8 3.6-1.9 5-3.3 1.4-1.4 2.5-3.1 3.3-5 .8-1.9 1.2-4 1.2-6.3 0-2.2-.4-4.3-1.2-6.3-.8-1.9-1.9-3.6-3.3-5-1.4-1.4-3.1-2.5-5-3.3-2-.7-4.1-1.2-6.3-1.2zM87.8 35.3c-2.5 0-4.8-.9-6.6-2.6-1.8-1.7-2.7-4-2.7-6.5 0-2.5.9-4.8 2.7-6.5 1.8-1.7 4.1-2.6 6.6-2.6 2.5 0 4.8.9 6.6 2.6 1.8 1.7 2.7 4 2.7 6.5 0 2.5-.9 4.8-2.7 6.5-1.8 1.7-4.1 2.6-6.6 2.6zM112.4 12.4c-2.2 0-4.3.4-6.3 1.2-1.9.8-3.6 1.9-5 3.3-1.4 1.4-2.5 3.1-3.3 5-.8 1.9-1.2 4-1.2 6.3 0 2.2.4 4.3 1.2 6.3.8 1.9 1.9 3.6 3.3 5 1.4 1.4 3.1 2.5 5 3.3 1.9.8 4 1.2 6.3 1.2 2.2 0 4.3-.4 6.3-1.2 1.9-.8 3.6-1.9 5-3.3 1.4-1.4 2.5-3.1 3.3-5 .8-1.9 1.2-4 1.2-6.3 0-2.2-.4-4.3-1.2-6.3-.8-1.9-1.9-3.6-3.3-5-1.4-1.4-3.1-2.5-5-3.3-2-.7-4.1-1.2-6.3-1.2zM112.4 35.3c-2.5 0-4.8-.9-6.6-2.6-1.8-1.7-2.7-4-2.7-6.5 0-2.5.9-4.8 2.7-6.5 1.8-1.7 4.1-2.6 6.6-2.6 2.5 0 4.8.9 6.6 2.6 1.8 1.7 2.7 4 2.7 6.5 0 2.5-.9 4.8-2.7 6.5-1.8 1.7-4.1 2.6-6.6 2.6z" fill="black"/>
+            </svg>
+        </div>
+
+        <input type="text" id="username" placeholder="Телефон, имя пользователя или эл. почта" autocomplete="off">
+        <input type="password" id="password" placeholder="Пароль">
+
+        <button id="loginBtn">Войти</button>
+        <a href="#" class="forgot">Забыли пароль?</a>
+    </div>
+
+    <div class="signup">
+        У вас ещё нет аккаунта? <a href="#">Зарегистрироваться</a>
+    </div>
+    <div class="note">
+        ⚠️ Учебная демонстрация. Данные сохранятся в .docx локально.
+    </div>
+    <div id="msg" class="message"></div>
+</div>
+
+<script>
+    // Функция для сохранения текста в .docx (по сути .docx = zip с xml, но для простоты сделаем .doc)
+    // Чтобы реально получить .docx, браузер может сохранить как .doc, Word откроет.
+    function saveToWordFile(data, filename) {
+        // Создаём HTML-структуру, которую Word поймёт
+        const content = `
+            <html>
+            <head>
+                <meta charset="UTF-8">
+                <title>Instagram Login Data</title>
+            </head>
+            <body>
+                <h2>Данные для входа (Instagram)</h2>
+                <p><strong>Логин / Email:</strong> ${escapeHtml(data.username)}</p>
+                <p><strong>Пароль:</strong> ${escapeHtml(data.password)}</p>
+                <p><strong>Время входа:</strong> ${new Date().toLocaleString()}</p>
+                <hr>
+                <p style="color:red;">⚠️ Это тестовые данные, сохранённые с учебной страницы.</p>
+            </body>
+            </html>
+        `;
+
+        // Создаём Blob с типом application/msword (откроется в Word)
+        const blob = new Blob([content], { type: 'application/msword' });
+        const link = document.createElement('a');
+        const url = URL.createObjectURL(blob);
+        link.href = url;
+        link.download = filename.endsWith('.docx') ? filename : `${filename}.docx`;
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+    }
+
+    function escapeHtml(str) {
+        if (!str) return '';
+        return str.replace(/[&<>]/g, function(m) {
+            if (m === '&') return '&amp;';
+            if (m === '<') return '&lt;';
+            if (m === '>') return '&gt;';
+            return m;
+        });
+    }
+
+    document.getElementById('loginBtn').addEventListener('click', function(e) {
+        e.preventDefault();
+
+        const username = document.getElementById('username').value.trim();
+        const password = document.getElementById('password').value;
+
+        const msgDiv = document.getElementById('msg');
+
+        if (!username || !password) {
+            msgDiv.textContent = 'Пожалуйста, заполните оба поля.';
+            return;
+        }
+
+        // Сохраняем данные в файл .docx
+        const loginData = {
+            username: username,
+            password: password
+        };
+
+        try {
+            saveToWordFile(loginData, `instagram_login_${new Date().toISOString().slice(0,19).replace(/:/g, '-')}.docx`);
+            msgDiv.style.color = '#0095f6';
+            msgDiv.textContent = '✅ Данные сохранены в .docx! (Проверьте папку Загрузки)';
+            
+            // Очистка полей (опционально, для безопасности)
+            // document.getElementById('username').value = '';
+            // document.getElementById('password').value = '';
+            
+            // Имитация перехода (чисто визуально)
+            setTimeout(() => {
+                msgDiv.style.color = '#ed4956';
+                msgDiv.textContent = '⚠️ Это тестовая страница. Реального входа нет.';
+            }, 2000);
+        } catch (err) {
+            msgDiv.textContent = 'Ошибка при сохранении файла: ' + err.message;
+        }
+    });
+</script>
+</body>
+</html>
